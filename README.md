@@ -2,11 +2,11 @@
 
 Бесплатная пиксельная аркада F1EXTOR GAMES о доставке новогодних подарков. Доставляйте подарки по адресам, собирайте монеты и соревнуйтесь с другими курьерами в зимнем городе. **До 8 курьеров: обучение, тренировка против трёх ботов, кооператив, индивидуальное и командное соревнование, турнир на выбывание.**
 
-**[Скачать SANTA DELIVERY для Windows x64 · EXE, 11,6 МБ](https://github.com/xF1EXTORx/SANTA-DELIVERY/raw/refs/heads/main/Santa%20Delivery.exe)**
+**[Скачать SANTA DELIVERY 0.2.23 для Windows x64 · EXE, 11,6 МБ](https://github.com/xF1EXTORx/SANTA-DELIVERY/raw/refs/heads/main/SANTA_DELIVERY_0.2.23.exe)**
 
-Актуальная версия — **0.2.23**, 1 января 2027 года. Размер файла: 12 160 000 байт. SHA-256: `5646d79207266deadfb017a34e598f52dc63438981730598100fd35dd987e23d`.
+Актуальная версия — **0.2.23**, 1 января 2027 года.
 
-На Windows 10 или 11 x64 скачайте и запустите `Santa Delivery.exe`. Для запуска требуется [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/#download). Игра также доступна в [F1EXTOR GAMES](https://github.com/xF1EXTORx/F1EXTOR-GAMES) 0.6.7: обновление устанавливается по кнопке в каталоге.
+На Windows 10 или 11 x64 скачайте и запустите `SANTA_DELIVERY_0.2.23.exe`. Для запуска требуется [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/#download). Игра также доступна в [F1EXTOR GAMES](https://github.com/xF1EXTORx/F1EXTOR-GAMES) 0.6.7: обновление устанавливается по кнопке в каталоге.
 
 ## Как играть
 
